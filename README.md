@@ -72,40 +72,23 @@ The application will run at:
 arduino
 Copy code
 http://localhost:3000
+
 💡 Project Overview
 This Contact Manager project was built to practice and strengthen:
 
 React component architecture
-
 Handling user input and form validation
-
 CRUD logic implementation
-
 State management and prop drilling
-
 Browser-based data persistence (LocalStorage)
-
 Creating responsive UI layouts
-
 Clean and maintainable code practices
-
-🖼️ Screenshots (Add later)
-You can add screenshots like this:
-
-scss
-Copy code
-![App Screenshot](./screenshots/home.png)
-(Place images inside a folder named /screenshots)
 
 📌 Future Enhancements
 Integrate backend using Node.js + MongoDB
-
 Add user authentication (Login/Signup)
-
 Improve UI with animations
-
 Add categories or tags for contacts
-
 Dark and Light theme toggle
 
 🤝 Connect With Me
